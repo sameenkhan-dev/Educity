@@ -1,0 +1,215 @@
+.contact {
+    margin: 80px auto;
+    width: 80%;
+    max-width: 1200px;
+}
+
+.contact-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.contact-title p {
+    color: #212EA0;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.contact-title h2 {
+    color: #0a1635;
+    font-size: 35px;
+    margin: 0;
+}
+
+
+/* Main Contact Area */
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 70px;
+}
+
+
+/* Left Side */
+
+.contact-left {
+    flex-basis: 40%;
+}
+
+.contact-left h3 {
+    color: #0a1635;
+    font-size: 25px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-left h3 img {
+    width: 25px;
+}
+
+.contact-left > p {
+    color: #676767;
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* Contact Information */
+
+.contact-left ul {
+    padding: 0;
+    margin: 0;
+}
+
+.contact-left ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0;
+    color: #676767;
+    font-size: 14px;
+}
+
+.contact-left ul li img {
+    width: 25px;
+}
+.contact-left ul li span{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* Right Side */
+
+.contact-right {
+    flex-basis: 50%;
+}
+
+.contact-right form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-right label {
+    color: #676767;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.contact-right input,
+.contact-right textarea {
+    border: none;
+    outline: none;
+    background: #eef0ff;
+    padding: 15px;
+    margin-bottom: 18px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-right textarea {
+    height: 100px;
+    resize: none;
+}
+
+.contact-right button {
+    width: 130px;
+    padding: 13px 18px;
+    border: none;
+    border-radius: 25px;
+    background: #212EA0;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.contact-right button span {
+    margin-left: 8px;
+}
+
+.contact-right button:hover {
+    background: #18227d;
+}
+
+
+/* Responsive */
+
+@media (max-width: 700px) {
+
+    .contact {
+        width: 90%;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contact-title h2 {
+        font-size: 28px;
+    }
+
+}
+.api span{
+    display: block;
+    margin:20px 0 ;
+}
+
+@media (max-width: 700px) {
+
+    .contact {
+        width: 90%;
+        margin: 60px auto;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contact-left,
+    .contact-right {
+        width: 100%;
+    }
+
+    .contact-left h3 {
+        font-size: 25px;
+    }
+
+    .contact-left p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .contact-left ul li {
+        font-size: 14px;
+        margin: 20px 0;
+    }
+
+    .contact-left ul li img {
+        width: 20px;
+    }
+
+    .contact-right form input,
+    .contact-right form textarea {
+        width: 100%;
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .contact-right form textarea {
+        height: 120px;
+    }
+
+    .contact-right form button {
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+}
